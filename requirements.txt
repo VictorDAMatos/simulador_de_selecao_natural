@@ -1,0 +1,9 @@
+"""
+Lista as dependências externas com versões fixadas para garantir reprodutibilidade entre máquinas e ambientes.
+Conteúdo principal
+customtkinter >= 5.x
+pytest >= 7.x
+statistics (stdlib — sem instalação extra)
+Tasks vinculadas
+T-01
+"""
